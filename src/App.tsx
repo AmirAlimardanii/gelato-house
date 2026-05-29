@@ -1,8 +1,10 @@
+import { Layout } from "./components/layouts";
+
 function App() {
   return (
-    <>
-      <div className="bg-red-400">hello</div>
-    </>
+    <Layout>
+      <div>test</div>
+    </Layout>
   );
 }
 
