@@ -1,7 +1,7 @@
 function App() {
   return (
     <>
-      <div>hello</div>
+      <div className="bg-red-400">hello</div>
     </>
   );
 }
